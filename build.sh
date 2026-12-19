@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 #
-# build.sh — interactive (or flag-driven) builder for the mobile pentest image.
+# build.sh — interactive (or flag-driven) builder for the AegisMobile image.
 # Asks the user which profile / tool groups to install, then runs docker build.
 #
 # Interactive:   ./build.sh
 # Non-interactive:
 #   ./build.sh --profile lean
-#   ./build.sh --profile full --tag mobile-pentest:full
+#   ./build.sh --profile full --tag aegismobile:full
 #   ./build.sh --profile custom --android 1 --ios 1 --dynamic 1 \
 #              --recon 1 --mobsf 0 --ghidra 0 --sdk 0
 #
@@ -42,7 +42,7 @@ ask_yn() { # prompt default  -> echoes 1/0
 
 if [ -z "$PROFILE" ]; then
     echo "=============================================="
-    echo "  Mobile Pentest Environment — image builder"
+    echo "  AegisMobile — image builder"
     echo "=============================================="
     echo
     echo "  Choose a profile:"
@@ -81,7 +81,7 @@ if [ "$PROFILE" = "custom" ]; then
     )
 fi
 
-[ -z "$IMAGE_TAG" ] && IMAGE_TAG="mobile-pentest:${PROFILE}"
+[ -z "$IMAGE_TAG" ] && IMAGE_TAG="aegismobile:${PROFILE}"
 
 echo
 echo "  Building image '${IMAGE_TAG}' (profile: ${PROFILE})"

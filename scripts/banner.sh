@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # Welcome banner shown when the container starts interactively.
 cat <<'BANNER'
-  __  __       _     _ _        ____            _            _
- |  \/  | ___ | |__ (_) | ___  |  _ \ ___ _ __ | |_ ___  ___| |_
- | |\/| |/ _ \| '_ \| | |/ _ \ | |_) / _ \ '_ \| __/ _ \/ __| __|
- | |  | | (_) | |_) | | |  __/ |  __/  __/ | | | ||  __/\__ \ |_
- |_|  |_|\___/|_.__/|_|_|\___| |_|   \___|_| |_|\__\___||___/\__|
-
-   Android + iOS Mobile Application Pentest Environment
+    _              _     __  __       _     _ _
+   / \   ___  __ _(_)___|  \/  | ___ | |__ (_) | ___
+  / _ \ / _ \/ _` | / __| |\/| |/ _ \| '_ \| | |/ _ \
+ / ___ \  __/ (_| | \__ \ |  | | (_) | |_) | | |  __/
+/_/   \_\___|\__, |_|___/_|  |_|\___/|_.__/|_|_|\___|
+             |___/
+   AegisMobile — Android + iOS Mobile App Pentest Environment
    ---------------------------------------------------------------
    workspace : /workspace        (mount your APKs / IPAs here)
    frida-srv : /opt/frida-server (push to device)

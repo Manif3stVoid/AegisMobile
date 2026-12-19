@@ -1,4 +1,4 @@
-# Mobile Application Pentest Environment
+# AegisMobile
 
 A **plug-and-play, cross-platform Docker environment** for Android *and* iOS mobile
 application penetration testing. Build it once on Windows, macOS, or Linux and get a
@@ -13,8 +13,8 @@ lean image or the full kitchen-sink, or lets you pick individual tool groups.
 ## Quick start
 
 ```bash
-git clone https://github.com/Manif3stVoid/Mobile-Application-Pentest.git
-cd Mobile-Application-Pentest
+git clone https://github.com/Manif3stVoid/AegisMobile.git
+cd AegisMobile
 
 # Interactive build — pick lean / full / custom
 ./build.sh            # Linux / macOS
@@ -22,14 +22,14 @@ cd Mobile-Application-Pentest
 .\build.ps1           # Windows PowerShell
 
 # Launch it (mounts the current dir at /workspace)
-./run.sh mobile-pentest:full
+./run.sh aegismobile:full
 ```
 
 Non-interactive (CI friendly):
 
 ```bash
 ./build.sh --profile lean
-./build.sh --profile full --tag mobile-pentest:full
+./build.sh --profile full --tag aegismobile:full
 ./build.sh --profile custom --android 1 --ios 1 --dynamic 1 \
            --recon 1 --mobsf 0 --ghidra 0 --sdk 0
 ```

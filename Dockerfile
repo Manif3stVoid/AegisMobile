@@ -1,11 +1,11 @@
 # syntax=docker/dockerfile:1
 #
-# Mobile Application Pentest Environment
+# AegisMobile
 # Plug-and-play Android + iOS mobile app pentesting toolbox.
 #
 # Build is profile-driven. Pick one:
-#   docker build --build-arg PROFILE=lean -t mobile-pentest:lean .
-#   docker build --build-arg PROFILE=full -t mobile-pentest:full .
+#   docker build --build-arg PROFILE=lean -t aegismobile:lean .
+#   docker build --build-arg PROFILE=full -t aegismobile:full .
 #
 # Or toggle individual groups (custom profile):
 #   docker build --build-arg PROFILE=custom \
@@ -14,15 +14,15 @@
 #       --build-arg INSTALL_MOBSF=0 \
 #       --build-arg INSTALL_GHIDRA=0 \
 #       --build-arg INSTALL_SDK=0 \
-#       -t mobile-pentest:custom .
+#       -t aegismobile:custom .
 #
 # The interactive ./build.sh wrapper sets these for you.
 
 FROM ubuntu:22.04
 
-LABEL org.opencontainers.image.title="Mobile Application Pentest Environment" \
+LABEL org.opencontainers.image.title="AegisMobile" \
       org.opencontainers.image.description="Android + iOS mobile app pentesting toolbox" \
-      org.opencontainers.image.source="https://github.com/Manif3stVoid/Mobile-Application-Pentest" \
+      org.opencontainers.image.source="https://github.com/Manif3stVoid/AegisMobile" \
       org.opencontainers.image.licenses="MIT"
 
 # ----- profile / group selection -------------------------------------------

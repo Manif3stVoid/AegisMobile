@@ -1,10 +1,10 @@
 <#
 .SYNOPSIS
-  Interactive (or parameter-driven) builder for the mobile pentest image on Windows.
+  Interactive (or parameter-driven) builder for the AegisMobile image on Windows.
 .EXAMPLE
   .\build.ps1
   .\build.ps1 -Profile lean
-  .\build.ps1 -Profile full -Tag mobile-pentest:full
+  .\build.ps1 -Profile full -Tag aegismobile:full
   .\build.ps1 -Profile custom -Android 1 -Ios 1 -Dynamic 1 -Recon 1 -Mobsf 0 -Ghidra 0 -Sdk 0
 #>
 param(
@@ -25,7 +25,7 @@ function Ask-YN($prompt, $def) {
 
 if ([string]::IsNullOrWhiteSpace($Profile)) {
     Write-Host "=============================================="
-    Write-Host "  Mobile Pentest Environment - image builder"
+    Write-Host "  AegisMobile - image builder"
     Write-Host "=============================================="
     Write-Host ""
     Write-Host "  1) lean    ~2GB   Android static + Frida/objection + scanners + adb"
@@ -59,7 +59,7 @@ if ($Profile -eq "custom") {
     )
 }
 
-if ([string]::IsNullOrWhiteSpace($Tag)) { $Tag = "mobile-pentest:$Profile" }
+if ([string]::IsNullOrWhiteSpace($Tag)) { $Tag = "aegismobile:$Profile" }
 
 Write-Host ""
 Write-Host "  Building image '$Tag' (profile: $Profile)"

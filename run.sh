@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 #
-# run.sh — launch the mobile pentest container with sensible defaults.
+# run.sh — launch the AegisMobile container with sensible defaults.
 #
 # Usage:
-#   ./run.sh [image]            # default image: mobile-pentest:full
+#   ./run.sh [image]            # default image: aegismobile:full
 #   WORKSPACE=~/apks ./run.sh   # override the mounted workspace dir
 #
 # Mounts the current directory (or $WORKSPACE) at /workspace, forwards the
@@ -11,12 +11,12 @@
 #
 set -euo pipefail
 
-IMAGE="${1:-mobile-pentest:full}"
+IMAGE="${1:-aegismobile:full}"
 WORKSPACE="${WORKSPACE:-$(pwd)}"
 
 DOCKER_ARGS=(
     -it --rm
-    --hostname mobile-pentest
+    --hostname aegismobile
     -v "${WORKSPACE}:/workspace"
     -p 8000:8000        # MobSF
     -p 27042:27042      # frida
