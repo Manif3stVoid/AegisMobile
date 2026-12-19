@@ -177,13 +177,6 @@
       "pinned": "26.12.1"
     },
     {
-      "name": "qark",
-      "type": "pypi",
-      "pkg": "qark",
-      "group": "recon",
-      "pinned": "4.0.0"
-    },
-    {
       "name": "mvt",
       "type": "pypi",
       "pkg": "mvt",

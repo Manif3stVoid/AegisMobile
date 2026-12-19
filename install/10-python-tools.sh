@@ -22,7 +22,8 @@ PIP_INSTALL \
     r2pipe \
     frida
 
-# qark (Quick Android Review Kit) — tolerate failure, it has heavy deps.
-PIP_INSTALL qark || echo "[!] qark install skipped"
+# NOTE: QARK (linkedin/qark) was dropped — unmaintained since 2019 and its
+# Python-2-era deps fail on modern Python 3. Its static-review role is covered
+# by quark-engine (a different, maintained tool), MobSF, semgrep and apkid.
 
 echo "[+] python tools done"

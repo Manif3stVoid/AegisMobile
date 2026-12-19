@@ -74,7 +74,7 @@ Be realistic about mobile testing from a Linux image:
 | **Android SDK** | adb, fastboot (always); full cmdline-tools/build-tools (full profile) |
 | **iOS** | libimobiledevice suite, ideviceinstaller, ipatool, class-dump, plistutil, **frida-ios-dump**, **bagbak**, device-side: **fsmon**, **dumpdecrypted**, **keychain_dumper** |
 | **Dynamic / reversing** | Frida + frida-tools, objection, radare2, r2frida, drozer, house, medusa, RMS (Runtime Mobile Security), dexcalibur, bundled **frida-server** binaries (android-arm/arm64/x86_64, ios-arm64) |
-| **Recon / scanning** | androguard, apkleaks, apkid, quark-engine, qark, MVT, semgrep, mitmproxy, nuclei, trufflehog |
+| **Recon / scanning** | androguard, apkleaks, apkid, quark-engine, MVT, semgrep, mitmproxy, nuclei, trufflehog |
 | **Frameworks** | MobSF (Mobile Security Framework, web UI on :8000) |
 | **Reverse engineering** | Ghidra (GUI + headless) |
 
