@@ -1,0 +1,236 @@
+{
+  "_comment": "Release sources for check-updates.sh. type: github|pypi|npm|apt|manual. 'pinned' is the version baked into the image; update it after rebuilding.",
+  "tools": [
+    {
+      "name": "apktool",
+      "type": "github",
+      "repo": "iBotPeaches/Apktool",
+      "group": "android-static",
+      "pinned": "3.0.3"
+    },
+    {
+      "name": "jadx",
+      "type": "github",
+      "repo": "skylot/jadx",
+      "group": "android-static",
+      "pinned": "1.5.7"
+    },
+    {
+      "name": "dex2jar",
+      "type": "github",
+      "repo": "pxb1988/dex2jar",
+      "group": "android-static",
+      "pinned": "2.4"
+    },
+    {
+      "name": "apkeep",
+      "type": "github",
+      "repo": "EFForg/apkeep",
+      "group": "android-static",
+      "pinned": "1.1.0"
+    },
+    {
+      "name": "platform-tools",
+      "type": "manual",
+      "url": "https://developer.android.com/tools/releases/platform-tools",
+      "group": "android-sdk",
+      "pinned": ""
+    },
+    {
+      "name": "ipatool",
+      "type": "github",
+      "repo": "majd/ipatool",
+      "group": "ios",
+      "pinned": "2.8.1"
+    },
+    {
+      "name": "frida-ios-dump",
+      "type": "github",
+      "repo": "AloneMonkey/frida-ios-dump",
+      "group": "ios",
+      "pinned": ""
+    },
+    {
+      "name": "bagbak",
+      "type": "npm",
+      "pkg": "bagbak",
+      "group": "ios",
+      "pinned": "5.1.2"
+    },
+    {
+      "name": "fsmon",
+      "type": "github",
+      "repo": "nowsecure/fsmon",
+      "group": "ios",
+      "pinned": "1.8.8"
+    },
+    {
+      "name": "dumpdecrypted",
+      "type": "github",
+      "repo": "stefanesser/dumpdecrypted",
+      "group": "ios",
+      "pinned": ""
+    },
+    {
+      "name": "keychain-dumper",
+      "type": "github",
+      "repo": "ptoomey3/Keychain-Dumper",
+      "group": "ios",
+      "pinned": "1.2.0"
+    },
+    {
+      "name": "class-dump",
+      "type": "github",
+      "repo": "nygard/class-dump",
+      "group": "ios",
+      "pinned": "3.4"
+    },
+    {
+      "name": "frida",
+      "type": "github",
+      "repo": "frida/frida",
+      "group": "dynamic",
+      "pinned": "17.32.1"
+    },
+    {
+      "name": "frida-tools",
+      "type": "pypi",
+      "pkg": "frida-tools",
+      "group": "dynamic",
+      "pinned": "14.13.2"
+    },
+    {
+      "name": "objection",
+      "type": "pypi",
+      "pkg": "objection",
+      "group": "dynamic",
+      "pinned": "1.12.5"
+    },
+    {
+      "name": "radare2",
+      "type": "github",
+      "repo": "radareorg/radare2",
+      "group": "dynamic",
+      "pinned": "6.2.6"
+    },
+    {
+      "name": "drozer",
+      "type": "pypi",
+      "pkg": "drozer",
+      "group": "dynamic",
+      "pinned": "3.1.0"
+    },
+    {
+      "name": "house",
+      "type": "pypi",
+      "pkg": "house",
+      "group": "dynamic",
+      "pinned": "0.1.10"
+    },
+    {
+      "name": "medusa",
+      "type": "github",
+      "repo": "Ch0pin/medusa",
+      "group": "dynamic",
+      "pinned": "3.9.6"
+    },
+    {
+      "name": "rms",
+      "type": "pypi",
+      "pkg": "rms-runtime-mobile-security",
+      "group": "dynamic",
+      "pinned": ""
+    },
+    {
+      "name": "dexcalibur",
+      "type": "npm",
+      "pkg": "dexcalibur",
+      "group": "dynamic",
+      "pinned": "0.7.10"
+    },
+    {
+      "name": "androguard",
+      "type": "pypi",
+      "pkg": "androguard",
+      "group": "recon",
+      "pinned": "4.1.4"
+    },
+    {
+      "name": "apkleaks",
+      "type": "pypi",
+      "pkg": "apkleaks",
+      "group": "recon",
+      "pinned": "2.6.3"
+    },
+    {
+      "name": "apkid",
+      "type": "pypi",
+      "pkg": "apkid",
+      "group": "recon",
+      "pinned": "3.2.0"
+    },
+    {
+      "name": "quark-engine",
+      "type": "pypi",
+      "pkg": "quark-engine",
+      "group": "recon",
+      "pinned": "26.12.1"
+    },
+    {
+      "name": "qark",
+      "type": "pypi",
+      "pkg": "qark",
+      "group": "recon",
+      "pinned": "4.0.0"
+    },
+    {
+      "name": "mvt",
+      "type": "pypi",
+      "pkg": "mvt",
+      "group": "recon",
+      "pinned": "2026.12.17"
+    },
+    {
+      "name": "semgrep",
+      "type": "pypi",
+      "pkg": "semgrep",
+      "group": "recon",
+      "pinned": "1.190.0"
+    },
+    {
+      "name": "mitmproxy",
+      "type": "pypi",
+      "pkg": "mitmproxy",
+      "group": "recon",
+      "pinned": "12.3.2"
+    },
+    {
+      "name": "nuclei",
+      "type": "github",
+      "repo": "projectdiscovery/nuclei",
+      "group": "recon",
+      "pinned": "3.11.1"
+    },
+    {
+      "name": "trufflehog",
+      "type": "github",
+      "repo": "trufflesecurity/trufflehog",
+      "group": "recon",
+      "pinned": "3.100.2"
+    },
+    {
+      "name": "mobsf",
+      "type": "github",
+      "repo": "MobSF/Mobile-Security-Framework-MobSF",
+      "group": "mobsf",
+      "pinned": "4.7.1"
+    },
+    {
+      "name": "ghidra",
+      "type": "github",
+      "repo": "NationalSecurityAgency/ghidra",
+      "group": "ghidra",
+      "pinned": "Ghidra_12.2_build"
+    }
+  ]
+}

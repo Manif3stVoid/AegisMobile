@@ -1,0 +1,56 @@
+# --- AI assistant / local context (do not track) ---
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+AGENTS.md
+GEMINI.md
+.cursor/
+.cursorrules
+.aider*
+.github/copilot-instructions.md
+
+# --- Secrets / credentials ---
+*.env
+.env
+.env.*
+*.pem
+*.key
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+*.cer
+credentials.json
+secrets.*
+
+# --- Mobile artifacts / samples (large, often sensitive) ---
+*.apk
+*.aab
+*.ipa
+*.dex
+*.xapk
+workspace/
+samples/
+output/
+decrypted/
+dumps/
+
+# --- Tool output / caches ---
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.gradle/
+*.sqlite
+mobsf_output/
+
+# --- IDE / editor ---
+.idea/
+.vscode/
+*.swp

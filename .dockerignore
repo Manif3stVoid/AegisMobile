@@ -1,0 +1,17 @@
+.git
+.gitignore
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+*.md
+!README.md
+workspace/
+samples/
+output/
+*.apk
+*.ipa
+*.aab
+*.log
+.DS_Store
+node_modules/
+__pycache__/
